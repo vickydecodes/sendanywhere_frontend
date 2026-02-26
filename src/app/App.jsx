@@ -15,13 +15,25 @@ function App() {
         position="top-right"
         autoClose={3000}
         hideProgressBar={false}
-        newestOnTop={false}
+        newestOnTop
         closeOnClick
         rtl={false}
         pauseOnFocusLoss
         draggable
         pauseOnHover
-        theme="light" 
+        theme="dark"
+        toastStyle={{
+          background: "#0f0f18",
+          border: "1px solid rgba(255,255,255,0.08)",
+          borderRadius: "12px",
+          color: "#e4e4e7",
+          fontSize: "13px",
+          fontWeight: 500,
+          boxShadow: "0 8px 32px rgba(0,0,0,0.4), 0 0 0 1px rgba(139,92,246,0.1)",
+        }}
+        progressStyle={{
+          background: "linear-gradient(to right, #7c3aed, #6366f1)",
+        }}
       />
     </Router>
   );

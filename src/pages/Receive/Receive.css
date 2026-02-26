@@ -1,81 +1,118 @@
-
-.receive_container { 
-    height: 100vh !important;
-    width: 100vw;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: #f4f6f9;
+.receive-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: "Segoe UI", sans-serif;
 }
 
-.receive_content {
-    height: 600px;
-    width: 90%;
-    max-width: 500px;
-    border: 2px solid #ccc;
-    border-radius: 15px;
-    padding: 40px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    background-color: #fff;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+.receive-card {
+  width: 420px;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  color: white;
+  animation: fadeIn 0.4s ease-in-out;
 }
 
-.receive_content h1 {
-    font-size: 24px;
-    color: #333;
-    margin-bottom: 20px;
+.receive-header {
+  text-align: center;
+  margin-bottom: 30px;
 }
 
-input[type="text"] {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 20px;
-    border: 2px solid #ccc;
-    border-radius: 5px;
-    font-size: 16px;
-    outline: none;
-    transition: border-color 0.3s ease;
+.receive-header h1 {
+  margin-bottom: 8px;
+  font-weight: 600;
 }
 
-input[type="text"]:focus {
-    border-color: #007bff;
+.receive-header p {
+  font-size: 14px;
+  opacity: 0.7;
 }
 
-button[type="submit"] {
-    background-color: #007bff;
-    color: #fff;
-    width: 100%;
-    padding: 12px;
-    border: none;
-    border-radius: 5px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+.receive-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
-button[type="submit"]:hover {
-    background-color: #0056b3;
+.receive-form input {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
 }
 
-.receive_content button {
-    margin-top: 20px;
-    background-color: #28a745;
-    color: #fff;
-    padding: 12px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-    transition: background-color 0.3s ease;
+.primary-btn {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.receive_content button:hover {
-    background-color: #218838;
+.primary-btn:hover {
+  background: #4f46e5;
 }
 
-input[type="file"] {
-    display: none;
+.file-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.file-icon {
+  font-size: 28px;
+}
+
+.file-name {
+  font-weight: 500;
+}
+
+.file-status {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.download-btn {
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #10b981;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.download-btn:hover {
+  background: #059669;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

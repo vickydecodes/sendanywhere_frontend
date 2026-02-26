@@ -1,17 +1,29 @@
-import React from "react";
-import { FaFile } from "react-icons/fa";
+/* eslint-disable react/prop-types */
+import { FaFileAlt } from "react-icons/fa";
 import "./SendFile.css";
 
-export default function SendFile({handleFileInput, name}) {
+export default function SendFile({ handleFileInput, name }) {
   return (
-      <label className="custum-file-upload" htmlFor="file">
-        <div className="icon">
-        <FaFile className="send_icon"/>
+    <label className="custom-file-upload">
+      <div className="upload-content">
+        <FaFileAlt className="upload-icon" />
+
+        <div className="upload-text">
+          {name ? (
+            <>
+              <span className="file-name">{name}</span>
+              <small>File selected</small>
+            </>
+          ) : (
+            <>
+              <span>Click to upload a file</span>
+              <small>Any file type supported</small>
+            </>
+          )}
         </div>
-        <div className="text">
-          {name === '' ? 'Click to upload image' : (<span>{name}</span>)}
-        </div>
-        <input type="file" id="file" onChange={handleFileInput} />
-      </label>
+      </div>
+
+      <input type="file" onChange={handleFileInput} />
+    </label>
   );
 }

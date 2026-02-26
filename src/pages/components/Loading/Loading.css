@@ -1,8 +1,9 @@
-.loading-container{
+.loading-container {
     height: 100vh;
     width: 100vw;
     display: flex;
     justify-content: center;
     align-items: center;
     padding-bottom: 100px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
 }
